@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perkembangan Teknologi di Era Digital</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #1e2230;
+      --text: #e8edf7;
+      --muted: #a3acc4;
+      --accent: #547acc;
+
+      --timbul: 8px 8px 16px #141722, -2px -2px 6px #3a4060, inset 1px 1px 1px #3a4060;
+      --cekung: inset 5px 5px 10px #141722, inset -5px -5px 10px #2a2f42;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      padding: 40px 20px;
+      font-family: "Plus Jakarta Sans", Arial, sans-serif;
+      line-height: 1.8;
+      color: var(--muted);
+      background: var(--bg);
+    }
+
+    /* Kotak timbul */
+    .container, .tombol a {
+      background: var(--bg);
+      box-shadow: var(--timbul);
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 44px 48px;
+      border-radius: 40px;
+    }
+
+    /* Judul */
+    h1, h2, h3, h4 {
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    h1 {
+      margin-bottom: 40px;
+      padding: 30px 24px;
+      text-align: center;
+      font-size: 32px;
+      color: var(--accent);
+      border-radius: 30px;
+      box-shadow: var(--cekung);
+    }
+
+    h2 {
+      margin: 44px 0 16px;
+      padding-left: 16px;
+      font-size: 24px;
+      border-left: 4px solid var(--accent);
+    }
+
+    h3 {
+      margin: 30px 0 8px;
+      font-size: 20px;
+    }
+
+    h4 {
+      margin: 24px 0 6px;
+      font-size: 17px;
+      color: var(--accent);
+    }
+
+    /* Isi teks */
+    p {
+      margin-bottom: 16px;
+      font-size: 16px;
+    }
+
+    b {
+      color: var(--text);
+    }
+
+    i {
+      color: var(--accent);
+    }
+
+    u {
+      text-decoration-color: var(--accent);
+      text-underline-offset: 4px;
+    }
+
+    p a {
+      color: var(--accent);
+    }
+
+    /* Tombol kembali */
+    .tombol {
+      margin-top: 40px;
+    }
+
+    .tombol a {
+      display: inline-block;
+      padding: 12px 30px;
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+      border-radius: 999px;
+      transition: color 0.2s;
+    }
+
+    .tombol a:hover {
+      color: var(--accent);
+      box-shadow: var(--cekung);
+    }
+
+    /* Fokus keyboard */
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    /* Layar kecil */
+    @media (max-width: 600px) {
+      body {
+        padding: 24px 14px;
+      }
+
+      .container {
+        padding: 28px 20px;
+        border-radius: 28px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+
+      h2 {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <h1>Perkembangan Teknologi di Era Digital</h1>
+
+    <h2>Teknologi dalam Kehidupan Sehari-hari</h2>
+    <p>
+      Teknologi telah menjadi bagian penting dalam kehidupan manusia.
+      Berbagai aktivitas yang sebelumnya dilakukan secara manual kini dapat
+      dilakukan dengan bantuan teknologi digital.
+    </p>
+
+    <h3>Peran Teknologi bagi Masyarakat</h3>
+    <p>
+      Penggunaan teknologi memberikan banyak manfaat bagi masyarakat.
+      <b>Komunikasi menjadi lebih cepat</b>, informasi dapat diperoleh dengan
+      mudah, dan berbagai pekerjaan dapat dilakukan secara lebih efisien.
+    </p>
+
+    <h3>Teknologi dalam Dunia Pendidikan</h3>
+    <p>
+      Dalam bidang pendidikan, teknologi membantu dosen dan mahasiswa dalam
+      proses pembelajaran. Materi pembelajaran dapat disampaikan melalui
+      berbagai media digital seperti website, video, dan platform
+      pembelajaran online.
+    </p>
+
+    <h4>Manfaat Pembelajaran Digital</h4>
+    <p>
+      Pembelajaran digital memberikan fleksibilitas kepada mahasiswa untuk
+      mengakses materi kapan saja.
+      <i>Proses belajar tidak lagi terbatas oleh ruang dan waktu.</i>
+    </p>
+
+    <h4>Pentingnya Literasi Digital</h4>
+    <p>
+      Meskipun teknologi memberikan banyak manfaat, pengguna harus memiliki
+      kemampuan dalam memilih dan menggunakan informasi secara bijak.
+      <u>Literasi digital sangat penting</u> agar masyarakat dapat menggunakan
+      teknologi secara aman dan bertanggung jawab.
+    </p>
+
+    <h3>Teknologi dan Masa Depan</h3>
+    <p>
+      Perkembangan teknologi akan terus berlangsung. Artificial Intelligence,
+      Internet of Things, dan teknologi digital lainnya diperkirakan akan
+      semakin banyak digunakan dalam kehidupan masyarakat dan dunia kerja.
+    </p>
+
+    <p>
+      Untuk mempelajari lebih lanjut mengenai perkembangan teknologi,
+      silakan mengunjungi
+      <a href="https://id.wikipedia.org/wiki/Teknologi" target="_blank" rel="noopener">halaman Wikipedia tentang teknologi</a>.
+    </p>
+
+    <h2>Kesimpulan</h2>
+    <p>
+      Teknologi memberikan berbagai kemudahan dalam kehidupan manusia.
+      Oleh karena itu, penggunaan teknologi perlu diimbangi dengan
+      pengetahuan dan kemampuan literasi digital agar manfaatnya dapat
+      dirasakan secara maksimal.
+    </p>
+
+    <nav class="tombol">
+      <a href="index.html">← Kembali ke beranda</a>
+    </nav>
+  </main>
+</body>
+</html>

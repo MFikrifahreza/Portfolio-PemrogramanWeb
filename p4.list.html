@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pertemuan 4 - Website Informasi Akademik</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #1e2230;
+      --text: #e8edf7;
+      --muted: #a3acc4;
+      --accent: #547acc;
+
+      --timbul: 8px 8px 16px #141722, -2px -2px 6px #3a4060, inset 1px 1px 1px #3a4060;
+      --cekung: inset 5px 5px 10px #141722, inset -5px -5px 10px #2a2f42;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 120px;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", Arial, sans-serif;
+      line-height: 1.75;
+      color: var(--muted);
+      background: var(--bg);
+    }
+
+    /* Kotak utama */
+    header, nav, main, footer {
+      width: calc(100% - 40px);
+      max-width: 1040px;
+      margin: 24px auto;
+    }
+
+    /* Semua kotak timbul */
+    header, footer, section, .btn-back, nav a {
+      background: var(--bg);
+      box-shadow: var(--timbul);
+    }
+
+    header, footer {
+      padding: 50px 30px;
+      text-align: center;
+      border-radius: 40px;
+    }
+
+    header h1 {
+      margin-bottom: 14px;
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.3;
+      color: var(--accent);
+    }
+
+    /* Tombol dan menu */
+    .btn-back, nav a {
+      display: inline-block;
+      padding: 8px 20px;
+      font-size: 14px;
+      font-weight: bold;
+      color: var(--text);
+      text-decoration: none;
+      border-radius: 999px;
+    }
+
+    .btn-back {
+      margin-bottom: 24px;
+    }
+
+    .btn-back:hover, nav a:hover {
+      color: var(--accent);
+      box-shadow: var(--cekung);
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    nav {
+      position: sticky;
+      top: 12px;
+      z-index: 10;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 12px 16px;
+      background: var(--bg);
+      border-radius: 35px;
+      box-shadow: var(--cekung);
+    }
+
+    /* Kartu */
+    main {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+    }
+
+    #beranda {
+      grid-column: 1 / -1;
+    }
+
+    section {
+      padding: 34px 30px;
+      border-radius: 35px;
+    }
+
+    h2, h3 {
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    h2 {
+      margin-bottom: 14px;
+      padding-left: 14px;
+      font-size: 24px;
+      border-left: 4px solid var(--accent);
+    }
+
+    p {
+      margin-bottom: 12px;
+    }
+
+    /* Daftar */
+    ul, ol {
+      margin: 12px 0 8px 22px;
+    }
+
+    li ul, li ol {
+      margin-top: 4px;
+      margin-bottom: 4px;
+    }
+
+    li::marker {
+      color: var(--accent);
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    footer a {
+      color: var(--accent);
+    }
+
+    /* Tablet dan HP: satu kolom */
+    @media (max-width: 820px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+
+      #beranda {
+        grid-column: auto;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <a class="btn-back" href="beranda.html">← Kembali ke beranda</a>
+    <h1>Website Informasi Akademik</h1>
+    <p>Website ini menyajikan informasi akademik untuk mahasiswa Program Studi Sistem Informasi.</p>
+  </header>
+
+  <nav aria-label="Navigasi halaman">
+    <a href="#beranda">Beranda</a>
+    <a href="#matakuliah">Mata Kuliah</a>
+    <a href="#jadwal">Jadwal</a>
+    <a href="#materi">Materi</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <main>
+    <section id="beranda">
+      <h2>Selamat Datang</h2>
+      <p>Halaman ini berisi daftar mata kuliah yang ada di semester 5 Program Studi Sistem Informasi.</p>
+    </section>
+
+    <section id="matakuliah">
+      <h2>Daftar Mata Kuliah</h2>
+      <p>Berikut mata kuliah yang dipelajari mahasiswa semester 5.</p>
+      <ul>
+        <li>Pemrograman Web 1</li>
+        <li>Rekayasa Web</li>
+        <li>Audit Sistem Informasi</li>
+        <li>Manajemen Sains</li>
+        <li>CRM</li>
+        <li>ERP</li>
+      </ul>
+    </section>
+
+    <section id="jadwal">
+      <h2>Jadwal Kegiatan Mahasiswa</h2>
+      <p>Berikut langkah-langkah yang dilakukan mahasiswa untuk mengikuti praktikum Pemrograman Web 1.</p>
+      <ol>
+        <li>Mahasiswa melakukan absensi</li>
+        <li>Mahasiswa menyimak materi</li>
+        <li>Mahasiswa membuka Visual Studio Code</li>
+        <li>Mahasiswa melakukan praktik coding</li>
+        <li>Mahasiswa menjalankan hasilnya di browser</li>
+      </ol>
+    </section>
+
+    <section id="materi">
+      <h2>Materi Pembelajaran</h2>
+      <p>Berikut materi pembahasan mata kuliah Pemrograman Web 1.</p>
+
+      <ul>
+        <li>
+          <strong>HTML</strong>
+          <ul>
+            <li>Struktur HTML</li>
+            <li>Pengaturan Teks HTML</li>
+            <li>
+              List HTML
+              <ul>
+                <li>Unordered List</li>
+                <li>Ordered List</li>
+                <li>Description List</li>
+              </ul>
+            </li>
+            <li>Link HTML</li>
+            <li>Image &amp; Video</li>
+            <li>Table</li>
+          </ul>
+        </li>
+      </ul>
+
+      <ol type="A">
+        <li>
+          <strong>CSS</strong>
+          <ol type="a">
+            <li>Color</li>
+            <li>Font</li>
+            <li>Background</li>
+            <li>Margin</li>
+          </ol>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer id="kontak">
+    <h3>Kontak</h3>
+    <p>Program Studi Sistem Informasi</p>
+    <p>Email: <a href="mailto:informasiSI@unpam.ac.id">informasiSI@unpam.ac.id</a></p>
+    <p>&copy; 2026 Pemrograman Web 1, Program Studi Sistem Informasi.</p>
+  </footer>
+</body>
+
+</html>

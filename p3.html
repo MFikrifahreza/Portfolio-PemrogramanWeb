@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Mahasiswa Sistem Informasi</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #1e2230;
+      --text: #e8edf7;
+      --muted: #a3acc4;
+      --accent: #547acc;
+
+      --timbul: 8px 8px 16px #141722, -2px -2px 6px #3a4060, inset 1px 1px 1px #3a4060;
+      --cekung: inset 5px 5px 10px #141722, inset -5px -5px 10px #2a2f42;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 50px 20px;
+      font-family: "Plus Jakarta Sans", Arial, sans-serif;
+      line-height: 1.7;
+      color: var(--muted);
+      background: var(--bg);
+    }
+
+    /* Judul */
+    h1, h2 {
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+      padding: 24px 28px;
+      font-size: 28px;
+      color: var(--accent);
+      border-radius: 30px;
+      box-shadow: var(--cekung);
+    }
+
+    h2 {
+      margin: 44px 0 16px;
+      padding-left: 16px;
+      font-size: 24px;
+      border-left: 4px solid var(--accent);
+    }
+
+    p {
+      margin-bottom: 10px;
+    }
+
+    /* Semua kotak timbul */
+    nav a, button, img, table, ul, form {
+      background: var(--bg);
+      box-shadow: var(--timbul);
+    }
+
+    /* Menu dan tombol */
+    nav {
+      margin-top: 20px;
+    }
+
+    nav a, button {
+      padding: 10px 24px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: bold;
+      color: var(--text);
+      text-decoration: none;
+      border: none;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    nav a {
+      display: inline-block;
+      margin: 0 8px 8px 0;
+    }
+
+    nav a:hover, button:hover {
+      color: var(--accent);
+      box-shadow: var(--cekung);
+    }
+
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    /* Profil: semua rata tengah */
+    #profil {
+        text-align: center;
+    }
+
+    #profil h2 {
+        padding-left: 0;
+        border-left: none;
+        border-bottom: 4px solid var(--accent);
+        display: inline-block;
+    }
+
+    /* Foto */
+    img {
+      display: block;
+      width: 180px;
+      margin: 20px auto;
+      padding: 8px;
+      border-radius: 40px;
+    }
+
+    /* Tabel */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: 30px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 14px 18px;
+      text-align: left;
+      border-bottom: 1px solid #2a2f42;
+    }
+
+    th {
+      color: var(--accent);
+    }
+
+    /* Daftar dan form */
+    ul, form {
+      padding: 28px;
+      border-radius: 35px;
+    }
+
+    ul {
+      padding-left: 54px;
+    }
+
+    li::marker {
+      color: var(--accent);
+    }
+
+    /* Input */
+    label {
+      display: block;
+      margin-bottom: 16px;
+    }
+
+    input, textarea {
+      display: block;
+      width: 100%;
+      margin-top: 8px;
+      padding: 12px 20px;
+      font-family: inherit;
+      color: var(--text);
+      border: none;
+      border-radius: 25px;
+      outline: none;
+      background: var(--bg);
+      box-shadow: var(--cekung);
+    }
+
+    input:focus, textarea:focus {
+      outline: 2px solid var(--accent);
+    }
+
+    textarea {
+      min-height: 120px;
+    }
+
+    button {
+      display: block;
+      margin: 24px auto 0;
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Portal Mahasiswa Sistem Informasi</h1>
+    <p>Universitas Pamulang</p>
+  </header>
+
+  <nav aria-label="Menu halaman">
+    <a href="index.html">Home</a>
+    <a href="#profil">Profil</a>
+    <a href="#akademik">Akademik</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <main>
+    <section id="profil">
+      <h2>Profil Mahasiswa</h2>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaFeioPLnEOiRJqeXk9mWZsfINuCow3ipsvFW3GBggpA&s=10" alt="Foto Muhammad Fiqri Fahreza">
+      <p>Nama: Muhammad Fiqri Fahreza</p>
+      <p>NIM: 241091700493</p>
+      <p>Program Studi: Sistem Informasi</p>
+    </section>
+
+    <section id="akademik">
+      <h2>Data Akademik</h2>
+      <table>
+        <tr>
+          <th>No</th>
+          <th>Mata Kuliah</th>
+          <th>SKS</th>
+          <th>Nilai</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>Pemrograman Web 1</td>
+          <td>3</td>
+          <td>A</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Basis Data</td>
+          <td>3</td>
+          <td>A-</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="kegiatan">
+      <h2>Kegiatan Mahasiswa</h2>
+      <ul>
+        <li>Seminar Teknologi</li>
+        <li>Workshop Pemrograman</li>
+        <li>Organisasi Mahasiswa</li>
+      </ul>
+    </section>
+
+    <section id="kontak">
+      <h2>Kontak</h2>
+      <form action="">
+        <label>Nama
+          <input type="text" name="nama">
+        </label>
+
+        <label>Email
+          <input type="email" name="email">
+        </label>
+
+        <label>Pesan
+          <textarea name="pesan"></textarea>
+        </label>
+
+        <button type="submit">Kirim</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sistem Informasi, Universitas Pamulang.</p>
+  </footer>
+</body>
+</html>
